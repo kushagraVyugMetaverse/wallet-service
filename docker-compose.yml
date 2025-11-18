@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  mongo:
+    image: mongo:6
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    ports:
+      - "27017:27017"
+
+  wallet:
+    build: .
+    env_file: .env
+    depends_on:
+      - mongo
+    ports:
+      - "3001:3001"
+volumes:
+  mongo-data:
