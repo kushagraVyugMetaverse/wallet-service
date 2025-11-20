@@ -1,7 +1,7 @@
 import Aedes from "aedes";
 import { createServer } from "aedes-server-factory";
 import { onAuthorizePublish } from "../utils/jwt.util.js";
-import ChatService from "./chat.service";
+import ChatService from "./chat.service.js";
 
 export default class MqttService {
   constructor() {

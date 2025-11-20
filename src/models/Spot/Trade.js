@@ -1,9 +1,9 @@
 import { model, Schema, Types } from "mongoose";
 import MongooseDelete from "mongoose-delete";
 import hidden from "mongoose-hidden";
-import paginatePlugin from "../services/paginate.service.js";
-import MqttService from "../services/mqtt.service.js";
-import Ticker from "./Ticker";
+import paginatePlugin from "../../services/paginate.service.js";
+import MqttService from "../../services/mqtt.service.js";
+import Ticker from "./Ticker.js";
 
 const schema = new Schema(
   {

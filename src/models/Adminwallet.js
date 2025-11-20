@@ -1,8 +1,8 @@
 import { model, Schema, Types } from "mongoose";
 import mongooseMethods from "../services/method.mongoose.js";
 import MqttService from "../services/mqtt.service.js";
-import Coin from "./Spot/Coin";
-import WalletLog from "./WalletLog";
+import Coin from "./Coin.js";
+import WalletLog from "./WalletLog.js";
 
 const schema = new Schema(
   {

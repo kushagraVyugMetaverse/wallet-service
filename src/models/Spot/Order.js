@@ -1,9 +1,9 @@
 import { model, Schema, Types } from "mongoose";
 import hidden from "mongoose-hidden";
-import paginatePlugin from "../services/paginate.service.js";
-import { depthAggregate } from "../utils/aggregates.js";
-import MqttService from "../services/mqtt.service.js";
-import Wallet from "../Wallet";
+import paginatePlugin from "../../services/paginate.service.js";
+import { depthAggregate } from "../../utils/aggregates.js";
+import MqttService from "../../services/mqtt.service.js";
+import Wallet from "../Wallet.js";
 
 const schema = new Schema(
   {

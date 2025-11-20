@@ -1,8 +1,8 @@
 import { Schema, model, Types } from "mongoose";
 import mongooseDelete from "mongoose-delete";
 import hidden from "mongoose-hidden";
-import mongooseMethods from "../services/method.mongoose.js";
-import Coin from "./Coin";
+import mongooseMethods from "../../services/method.mongoose.js";
+import Coin from "../Coin.js";
 
 const schema = new Schema(
   {

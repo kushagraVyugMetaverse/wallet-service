@@ -1,10 +1,10 @@
 import { Schema, model, Types } from "mongoose";
 import hidden from "mongoose-hidden";
-import paginate from "../services/paginate.service";
+import paginate from "../services/paginate.service.js";
 import bcrypt from "bcrypt";
 import { generateReferralCode } from "../utils/index.js";
-import Coin from "./Spot/Coin";
-import Wallet from "./Wallet";
+import Coin from "./Coin.js";
+import Wallet from "./Wallet.js";
 
 
 const schema = new Schema(

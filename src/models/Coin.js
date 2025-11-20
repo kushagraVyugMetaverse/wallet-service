@@ -1,10 +1,10 @@
 import { model, Schema, Types } from "mongoose";
 import mongooseDelete from "mongoose-delete";
 import hidden from "mongoose-hidden";
-import mongooseMethods from "src/services/method.mongoose";
-import paginateService from "../../services/paginate.service";
-import User from "../User";
-import Wallet from "../Wallet";
+import mongooseMethods from "../services/method.mongoose.js";
+import paginateService from "../services/paginate.service.js";
+import User from "./User.js";
+import Wallet from "./Wallet.js";
 
 const schema = new Schema(
   {

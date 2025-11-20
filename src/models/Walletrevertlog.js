@@ -1,6 +1,6 @@
 import { model, Schema } from "mongoose";
 import hidden from "mongoose-hidden";
-import paginateService from "../services/paginate.service";
+import paginateService from "../services/paginate.service.js";
 
 const schema = new Schema({}, { timestamps: true });
 
